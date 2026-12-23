@@ -24,6 +24,14 @@ Kochchi Desk is a helpdesk for a made-up Sri Lankan train booking service, wired
 
 In Colab: open the original notebook, save a copy in Drive, add a Colab secret named `GOOGLE_API_KEY`, then run the cells from top to bottom. Locally: follow the original repo's `LOCAL_SETUP.md` and put the key in `.env`.
 
+## My run
+
+[kochchi_desk_my_run.ipynb](kochchi_desk_my_run.ipynb) is my own run of the codelab notebook in Colab on 23 Dec 2026, with my Gemini API key kept in Colab Secrets. It shows all three parts working end to end:
+
+- Part 1: the single agent looks up a booking with a tool
+- Part 2: the supervisor hands questions to the Bookings and Timetable specialists
+- Part 3: memory across turns, fact and procedure recall by meaning, and a refund that waits for approval (one approved, one rejected)
+
 ## My notes
 
 See [NOTES.md](NOTES.md) for what I took from the session.
