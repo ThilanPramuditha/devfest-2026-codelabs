@@ -1,0 +1,29 @@
+# Codelab 1: Kochchi Desk, a multi-agent helpdesk
+
+Following the codelab *Discover the true harness of multi-agent systems* by Isuru Alagiyawanna. Original notebook: [kochchi_desk_workshop.ipynb](https://github.com/machinelearningzuu/multi-agent-harness-workshop/blob/main/notebooks/kochchi_desk_workshop.ipynb).
+
+Kochchi Desk is a helpdesk for a made-up Sri Lankan train booking service, wired by hand in LangGraph with Gemini.
+
+## What it builds
+
+| Part | What it adds |
+|---|---|
+| 1 | One agent, one tool and the agent loop: the model asks for a tool, the code runs it and hands back the result |
+| 2 | A supervisor that hands off to two specialists, Bookings and Timetable, each with only its own tools |
+| 3 | Long-term memory in SQLite (episodic, semantic and procedural, with vector search over Gemini embeddings) and a human approval step before any refund |
+
+## AI and ML used
+
+- Gemini 3.8 Flash through `langchain-google-genai`, with fallback models
+- Tool calling and a hand-written agent loop in LangGraph
+- Multi-agent routing with `Command(goto=...)`
+- Gemini embeddings and `sqlite-vec` for memory search
+- Human-in-the-loop with `interrupt()`
+
+## Run it
+
+In Colab: open the original notebook, save a copy in Drive, add a Colab secret named `GOOGLE_API_KEY`, then run the cells from top to bottom. Locally: follow the original repo's `LOCAL_SETUP.md` and put the key in `.env`.
+
+## My notes
+
+See [NOTES.md](NOTES.md) for what I took from the session.
