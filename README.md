@@ -30,3 +30,7 @@ Each folder has a README, and folders 01 and 02 also have my session notes (`NOT
 - Event by GDG Sri Lanka
 
 The codelab material belongs to the speakers. This repo holds my setup test, my own runs of the codelabs with screenshots, and my session notes, and links to the original repos for the full code.
+
+## License
+
+My own files are under the [MIT License](LICENSE). The codelab material belongs to the speakers and follows the terms of their repos.
