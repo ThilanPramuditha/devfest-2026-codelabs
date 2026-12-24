@@ -32,6 +32,13 @@ In Colab: open the original notebook, save a copy in Drive, add a Colab secret n
 - Part 2: the supervisor hands questions to the Bookings and Timetable specialists
 - Part 3: memory across turns, fact and procedure recall by meaning, and a refund that waits for approval (one approved, one rejected)
 
+## Tracing with Langfuse
+
+I ran the notebook again with Langfuse keys in Colab Secrets (keys are not in the notebook), so every agent run was traced:
+
+- [langfuse-traces](screenshots/langfuse-traces.jpg): the 12 LangGraph traces from my run, one for each question to the desk
+- [langfuse-trace-approval](screenshots/langfuse-trace-approval.jpg): the approved refund, showing `human_approval`, `lookup_booking`, `cancel_booking` and the Gemini calls (two failed and the fallback model answered), with time, cost and tokens
+
 ## My notes
 
 See [NOTES.md](NOTES.md) for what I took from the session.
